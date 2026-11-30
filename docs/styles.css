@@ -31,6 +31,11 @@ h1, h2, h3, h4, p, ul {
   margin: 0;
 }
 
+main p:not(.project-venue, .publication-authors, .experience-date, .reviewer-note) {
+  text-align: justify;
+  hyphens: auto;
+}
+
 h1, h2, h3, h4 {
   color: var(--ink);
   line-height: 1.25;
