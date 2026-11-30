@@ -201,11 +201,11 @@ img {
 }
 
 .intro p {
-  max-width: 61ch;
   font-size: clamp(1rem, 1.5vw, 1.125rem);
 }
 
 .intro p + p {
+  max-width: 61ch;
   margin-top: .8rem;
   color: var(--muted);
   font-size: 1rem;
@@ -326,7 +326,6 @@ summary:hover {
 }
 
 .project-venue cite, .publication-meta cite, .workshop-title {
-  font-style: normal;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .17em;
