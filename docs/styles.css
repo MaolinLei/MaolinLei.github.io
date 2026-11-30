@@ -290,24 +290,6 @@ summary:hover {
   margin-bottom: .35rem;
 }
 
-.publication-group + .publication-group {
-  margin-top: 1.9rem;
-}
-
-.publication-group {
-  display: grid;
-  grid-template-columns: 4rem minmax(0, 1fr);
-  gap: 1rem;
-}
-
-.publication-year {
-  padding-top: .15rem;
-  color: var(--muted);
-  font-size: 1.1875rem;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-}
-
 .publication-list, .news-list, .experience-list, .recognition-list {
   padding: 0;
   list-style: none;
@@ -330,7 +312,7 @@ summary:hover {
   text-underline-offset: .17em;
 }
 
-.publication h4 {
+.publication h3 {
   margin-bottom: .2rem;
   font-size: 1.0625rem;
   font-weight: 650;
@@ -439,12 +421,6 @@ summary:hover {
   .interests {
     padding-top: 1.1rem;
   }
-
-  .publication-group {
-    grid-template-columns: minmax(0, 1fr);
-    gap: .7rem;
-  }
-
 }
 
 @media (max-width: 30rem) {
