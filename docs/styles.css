@@ -31,7 +31,7 @@ h1, h2, h3, h4, p, ul {
   margin: 0;
 }
 
-main p:not(.project-venue, .publication-authors, .experience-date, .reviewer-note) {
+main p:not(.project-venue, .publication-authors, .reviewer-note) {
   text-align: justify;
   hyphens: auto;
 }
@@ -290,7 +290,7 @@ summary:hover {
   margin-bottom: .35rem;
 }
 
-.publication-list, .news-list, .experience-list, .recognition-list {
+.publication-list, .news-list, .recognition-list {
   padding: 0;
   list-style: none;
 }
@@ -300,7 +300,7 @@ summary:hover {
   gap: 1.45rem;
 }
 
-.project-venue, .publication-meta, .list-year, .news-list time, .experience-date {
+.project-venue, .publication-meta, .list-year, .news-list time {
   color: var(--muted);
   font-size: .875rem;
   font-weight: 600;
@@ -338,7 +338,7 @@ summary:hover {
   gap: 1rem;
 }
 
-.experience-list h3, .recognition-list h3 {
+.recognition-list h3 {
   margin-block: .15rem .3rem;
   font-size: 1rem;
   font-weight: 700;
