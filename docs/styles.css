@@ -364,6 +364,24 @@ summary:hover {
   margin-top: 1rem;
 }
 
+.visitor-map {
+  max-width: 28rem;
+}
+
+.visitor-map h2 {
+  margin-bottom: .75rem;
+  font-size: 1.125rem;
+  font-weight: 650;
+}
+
+.visitor-map a {
+  display: block;
+}
+
+.visitor-map img {
+  height: auto;
+}
+
 .site-footer {
   border-top: 1px solid var(--rule);
 }
