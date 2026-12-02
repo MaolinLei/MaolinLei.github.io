@@ -275,7 +275,7 @@ img {
   background: #f5f6f7;
 }
 
-.project-image img {
+.project-image img, .project-image video {
   position: absolute;
   inset: 0;
   width: 100%;
