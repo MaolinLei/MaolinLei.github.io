@@ -325,14 +325,20 @@ img {
   min-height: 200px;
 }
 
-.project-demo-close {
+.project-demo-open, .project-demo-close {
   padding: 0;
   border: 0;
   background: none;
   color: var(--accent);
   font: inherit;
   text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .23em;
   cursor: pointer;
+}
+
+.project-demo-open:hover, .project-demo-close:hover {
+  color: var(--ink);
 }
 
 .project h3 {
