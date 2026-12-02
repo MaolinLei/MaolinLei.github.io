@@ -1,15 +1,10 @@
 for (const poster of document.querySelectorAll('.project-demo[data-video-id]')) {
+  const media = poster.parentElement;
   const project = poster.closest('.project');
-  const links = project.querySelector('.project-links');
-  const demoButton = links.querySelector('.project-demo-open');
+  const demoButton = project.querySelector('.project-demo-open');
+  const playLabel = demoButton.getAttribute('aria-label');
 
-  function openPlayer(trigger) {
-    const openFrame = project.querySelector('.project-image iframe');
-    if (openFrame) {
-      openFrame.focus();
-      return;
-    }
-
+  function openPlayer() {
     const title = project.querySelector('h3').textContent.trim();
     const player = document.createElement('iframe');
     player.title = `${title} demo`;
@@ -18,20 +13,9 @@ for (const poster of document.querySelectorAll('.project-demo[data-video-id]')) 
     player.allowFullscreen = true;
     player.referrerPolicy = 'strict-origin-when-cross-origin';
 
-    const close = document.createElement('button');
-    close.type = 'button';
-    close.className = 'project-demo-close';
-    close.textContent = 'Close video';
-    close.addEventListener('click', () => {
-      player.replaceWith(poster);
-      project.classList.remove('project-playing');
-      close.remove();
-      trigger.focus();
-    });
-
-    project.classList.add('project-playing');
     poster.replaceWith(player);
-    links.append(close);
+    demoButton.setAttribute('aria-expanded', 'true');
+    demoButton.setAttribute('aria-label', `Close ${title} demo`);
     player.focus();
   }
 
@@ -40,7 +24,17 @@ for (const poster of document.querySelectorAll('.project-demo[data-video-id]')) 
       return;
     }
     event.preventDefault();
-    openPlayer(poster);
+    openPlayer();
   });
-  demoButton.addEventListener('click', () => openPlayer(demoButton));
+  demoButton.addEventListener('click', () => {
+    const player = media.querySelector('iframe');
+    if (player) {
+      player.replaceWith(poster);
+      demoButton.setAttribute('aria-expanded', 'false');
+      demoButton.setAttribute('aria-label', playLabel);
+      demoButton.focus();
+      return;
+    }
+    openPlayer();
+  });
 }

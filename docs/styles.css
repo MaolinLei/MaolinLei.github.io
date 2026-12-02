@@ -262,7 +262,7 @@ img {
 
 .project {
   display: grid;
-  grid-template-columns: minmax(8rem, 33%) minmax(0, 1fr);
+  grid-template-columns: minmax(200px, 33%) minmax(0, 1fr);
   align-items: start;
   gap: clamp(1rem, 2.35vw, 1.4rem);
 }
@@ -273,6 +273,11 @@ img {
   overflow: hidden;
   border-radius: .35rem;
   background: #f5f6f7;
+}
+
+.project-embed {
+  width: 100%;
+  min-height: 200px;
 }
 
 .project-image img, .project-image video, .project-image iframe {
@@ -317,15 +322,9 @@ img {
   outline-offset: -4px;
 }
 
-.project.project-playing {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.project-playing .project-image {
-  min-height: 200px;
-}
-
-.project-demo-open, .project-demo-close {
+.project-demo-open {
+  display: inline-grid;
+  justify-items: start;
   padding: 0;
   border: 0;
   background: none;
@@ -337,8 +336,17 @@ img {
   cursor: pointer;
 }
 
-.project-demo-open:hover, .project-demo-close:hover {
+.project-demo-open:hover {
   color: var(--ink);
+}
+
+.project-demo-open span {
+  grid-area: 1 / 1;
+}
+
+.project-demo-open[aria-expanded="false"] .project-demo-close-label,
+.project-demo-open[aria-expanded="true"] .project-demo-label {
+  visibility: hidden;
 }
 
 .project h3 {

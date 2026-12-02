@@ -6,8 +6,8 @@
   <meta name="description" content="Maolin Lei's research on modular robotics, task-driven design, motion planning, and control.">
   <meta name="theme-color" content="#ffffff">
   <title>Maolin Lei | Modular Robotics</title>
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="demo-player.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="demo-player.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -64,7 +64,7 @@
         </div>
         <div class="project-list">
           <article class="project">
-            <div class="project-image">
+            <div class="project-image project-embed">
               <a class="project-demo" href="https://youtu.be/CJrdlK2ASJc" data-video-id="CJrdlK2ASJc" aria-label="Play the IJRR modular manipulator demo">
                 <img src="assets/ijrr-modular-drilling-demo.webp" width="640" height="360" alt="Overhead view of the blue bi-branch modular manipulator during a drilling experiment">
               </a>
@@ -75,12 +75,15 @@
               <p>Co-optimizing robot morphology and mounting pose with a motion planner in the design loop.</p>
               <div class="project-links">
                 <a href="https://arxiv.org/abs/2512.16069" aria-label="arXiv preprint for task-driven design of modular manipulators">Preprint</a>
-                <button class="project-demo-open" type="button" aria-label="Play the IJRR modular manipulator demo">Demo</button>
+                <button class="project-demo-open" type="button" aria-expanded="false" aria-label="Play the IJRR modular manipulator demo">
+                  <span class="project-demo-label">Demo</span>
+                  <span class="project-demo-close-label">Close</span>
+                </button>
               </div>
             </div>
           </article>
           <article class="project">
-            <div class="project-image">
+            <div class="project-image project-embed">
               <a class="project-demo" href="https://youtu.be/CSVVkLLrgqs" data-video-id="CSVVkLLrgqs" aria-label="Play the CDC hierarchical MPC demo">
                 <img src="assets/cdc-2025-pick-and-place.webp" width="640" height="360" alt="Green modular manipulator in a pick-and-place experiment" loading="lazy">
               </a>
@@ -91,12 +94,15 @@
               <p>Using the same controller to execute tasks across different modular manipulator configurations.</p>
               <div class="project-links">
                 <a href="https://doi.org/10.1109/CDC57313.2025.11312574" aria-label="CDC 2025 hierarchical MPC paper">Paper</a>
-                <button class="project-demo-open" type="button" aria-label="Play the CDC hierarchical MPC demo">Demo</button>
+                <button class="project-demo-open" type="button" aria-expanded="false" aria-label="Play the CDC hierarchical MPC demo">
+                  <span class="project-demo-label">Demo</span>
+                  <span class="project-demo-close-label">Close</span>
+                </button>
               </div>
             </div>
           </article>
           <article class="project">
-            <div class="project-image">
+            <div class="project-image project-embed">
               <a class="project-demo" href="https://youtu.be/tHNVn_fgA6o" data-video-id="tHNVn_fgA6o" aria-label="Play the IROS modular manipulator design demo">
                 <img src="assets/iros-2024-design-and-mount.webp" width="640" height="360" alt="Blue modular manipulator on a wheeled platform during a drilling experiment" loading="lazy">
               </a>
@@ -107,12 +113,15 @@
               <p>Selecting the robot’s module configuration and mounting pose for a specific manipulation task.</p>
               <div class="project-links">
                 <a href="https://doi.org/10.1109/IROS58592.2024.10802089" aria-label="IROS 2024 modular manipulator design paper">Paper</a>
-                <button class="project-demo-open" type="button" aria-label="Play the IROS modular manipulator design demo">Demo</button>
+                <button class="project-demo-open" type="button" aria-expanded="false" aria-label="Play the IROS modular manipulator design demo">
+                  <span class="project-demo-label">Demo</span>
+                  <span class="project-demo-close-label">Close</span>
+                </button>
               </div>
             </div>
           </article>
           <article class="project" id="concert-project">
-            <div class="project-image">
+            <div class="project-image project-embed">
               <a class="project-demo" href="https://www.youtube.com/watch?v=cT8fmV-mckU" data-video-id="cT8fmV-mckU" aria-label="Play the IIT CONCERT platform demo">
                 <img src="assets/concert-morphologies.webp" width="990" height="559" alt="Four configurations of the CONCERT modular robot performing construction tasks">
               </a>
@@ -123,7 +132,10 @@
               <p>Reconfiguring robot modules into different assemblies for construction tasks.</p>
               <div class="project-links">
                 <a href="https://doi.org/10.1002/rob.70092" aria-label="CONCERT paper in Journal of Field Robotics">Paper</a>
-                <button class="project-demo-open" type="button" aria-label="Play the IIT CONCERT platform demo">IIT demo</button>
+                <button class="project-demo-open" type="button" aria-expanded="false" aria-label="Play the IIT CONCERT platform demo">
+                  <span class="project-demo-label">IIT demo</span>
+                  <span class="project-demo-close-label">Close</span>
+                </button>
                 <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/rob.70092#support-information-section">Supplementary video (Wiley)</a>
               </div>
             </div>
