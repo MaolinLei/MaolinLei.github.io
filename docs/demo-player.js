@@ -1,4 +1,4 @@
-for (const poster of document.querySelectorAll('.project-demo[data-video-id], .project-demo[data-direct-video]')) {
+for (const poster of document.querySelectorAll('.project-demo')) {
   const media = poster.parentElement;
   const project = poster.closest('.project');
   const demoButton = project.querySelector('.project-demo-open');
@@ -17,7 +17,7 @@ for (const poster of document.querySelectorAll('.project-demo[data-video-id], .p
       player.setAttribute('aria-label', playLabel);
     } else {
       player.title = `${title} demo`;
-      player.src = `https://www.youtube-nocookie.com/embed/${poster.dataset.videoId}?autoplay=1&playsinline=1`;
+      player.src = poster.dataset.embedSrc ?? `https://www.youtube-nocookie.com/embed/${poster.dataset.videoId}?autoplay=1&playsinline=1`;
       player.allow = 'autoplay; encrypted-media; picture-in-picture';
       player.allowFullscreen = true;
       player.referrerPolicy = 'strict-origin-when-cross-origin';
